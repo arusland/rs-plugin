@@ -1,0 +1,14 @@
+[workspace]
+members = [
+    "main-program",
+    "plugin",
+    "shared"
+]
+
+resolver = "2"
+
+[workspace.dependencies]
+libloading = "0.8"
+
+[workspace.metadata]
+description = "Dynamic plugin loading example in Rust"

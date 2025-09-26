@@ -1,0 +1,12 @@
+[package]
+name = "main-program"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "main-program"
+path = "src/main.rs"
+
+[dependencies]
+libloading = "0.8"
+shared = { path = "../shared" }
